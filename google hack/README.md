@@ -3,7 +3,7 @@
 ## Project Title & Live Demo Link
 
 **Project:** StockSense — MSME Inventory & Dead-Stock Optimizer    
-**Public GitHub repository:** `[https://github.com/tanmayawad48-a11y/google-hackthon]`
+**Public GitHub repository:** `[https://github.com/tanmayawad48-a11y/hack]`
 
 The app opens directly to a populated dashboard. It has no login or signup flow. Its default 50-SKU dataset is synthetic and is included for demonstration and evaluation.
 
